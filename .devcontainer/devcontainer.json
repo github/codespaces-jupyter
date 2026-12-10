@@ -1,20 +1,11 @@
-{
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
-  "hostRequirements": {
-    "cpus": 4
-  },
-  "waitFor": "onCreateCommand",
-  "updateContentCommand": "python3 -m pip install -r requirements.txt",
-  "postCreateCommand": "",
-  "customizations": {
-    "codespaces": {
-      "openFiles": []
-    },
-    "vscode": {
-      "extensions": [
-        "ms-toolsai.jupyter",
-        "ms-python.python"
-      ]
-    }
-  }
-}
+"ghcr.io/devcontainers-extra/features/invoke:1": {}
+"ghcr.io/szkiba/devcontainer-features/mdcode:1": {}
+"ghcr.io/szkiba/devcontainer-features/cdo:1": {}
+"ghcr.io/rosstaco/devcontainer-features/package-source-overrides:1": {}
+"ghcr.io/devcontainers-extra/features/prometheus:1": {}
+"ghcr.io/devcontainers-extra/features/consul-asdf:2": {}
+"ghcr.io/christophermacgown/devcontainer-features/easy-container-hooks:1": {}
+"ghcr.io/helpers4/devcontainer/pnpm-store:1": {}
+"ghcr.io/georgofenbeck/features/thefuck-pipx:1": {}
+"ghcr.io/gvatsal60/dev-container-features/uv:0": {}
+"ghcr.io/devcontainer-community/devcontainer-features/socket.dev-sfw-free:1": {}
